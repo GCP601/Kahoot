@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Arduino & IoT</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #060e8a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            background: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .flags {
+            display: flex;
+            gap: 10px;
+        }
+
+        .flag {
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 25px solid;
+        }
+
+        .flag:nth-child(1) { border-top-color: #ef4444; }
+        .flag:nth-child(2) { border-top-color: #3b82f6; }
+        .flag:nth-child(3) { border-top-color: #22c55e; }
+        .flag:nth-child(4) { border-top-color: #f59e0b; }
+
+        .progress {
+            background: rgba(255,255,255,0.3);
+            padding: 12px 24px;
+            border-radius: 25px;
+            color: white;
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        .controls {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s;
+            backdrop-filter: blur(10px);
+        }
+
+        button:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+
+        .quiz-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .question-header {
+            background: linear-gradient(135deg, #050772 0%, #b5b2bd 100%);
+            padding: 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .question-text {
+            font-size: 36px;
+            font-weight: bold;
+            line-height: 1.4;
+        }
+
+        .answers-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .answer-btn {
+            padding: 40px;
+            border: none;
+            border-radius: 15px;
+            font-size: 26px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .answer-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .answer-btn:active {
+            transform: scale(0.98);
+        }
+
+        .answer-btn.red { background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); }
+        .answer-btn.blue { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+        .answer-btn.orange { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+        .answer-btn.green { background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%); }
+
+        .answer-btn.correct {
+            animation: correctAnswer 0.6s;
+        }
+
+        .answer-btn.incorrect {
+            animation: incorrectAnswer 0.6s;
+            opacity: 0.5;
+        }
+
+        @keyframes correctAnswer {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @keyframes incorrectAnswer {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+
+        .success-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(34, 197, 94, 0.95);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            animation: fadeIn 0.3s;
+        }
+
+        .success-overlay.show {
+            display: flex;
+        }
+
+        .success-content {
+            text-align: center;
+            color: white;
+            animation: scaleIn 0.5s;
+        }
+
+        .success-icon {
+            font-size: 120px;
+            margin-bottom: 20px;
+            animation: bounce 0.6s;
+        }
+
+        .success-text {
+            font-size: 64px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes scaleIn {
+            0% { transform: scale(0.5); opacity: 0; }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            25% { transform: translateY(-30px); }
+            50% { transform: translateY(0); }
+            75% { transform: translateY(-15px); }
+        }
+
+        .results {
+            text-align: center;
+            padding: 60px 40px;
+        }
+
+        .results h2 {
+            color: #6366f1;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .score {
+            font-size: 96px;
+            font-weight: bold;
+            color: #6366f1;
+            margin: 30px 0;
+        }
+
+        .results p {
+            font-size: 28px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .restart-btn {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            color: white;
+            padding: 18px 50px;
+            border-radius: 30px;
+            font-size: 24px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .restart-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+        }
+
+        .json-input {
+            display: none;
+        }
+
+        #loadStatus {
+            color: white;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="success-overlay" id="successOverlay">
+        <div class="success-content">
+            <div class="success-icon">✓</div>
+            <div class="success-text">Correto!</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">🎯</div>
+            <div class="progress" id="progress">1 de 5</div>
+            <div class="flags">
+                <div class="flag"></div>
+                <div class="flag"></div>
+                <div class="flag"></div>
+                <div class="flag"></div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button onclick="startQuiz()">▶️ Jogar Quiz</button>
+            <button onclick="document.getElementById('jsonFile').click()">📥 Importar JSON</button>
+            <button onclick="manageQuestions()">📝 Gerenciar Questões</button>
+            <button onclick="exportQuestions()">💾 Exportar Questões</button>
+        </div>
+        <div id="loadStatus"></div>
+
+        <input type="file" id="jsonFile" class="json-input" accept=".json" onchange="loadJSON(event)">
+
+        <div class="quiz-card" id="quizCard">
+            <div class="question-header">
+                <div class="question-text" id="questionText">Clique em "Jogar Quiz" para começar!</div>
+            </div>
+            <div class="answers-grid" id="answersGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        let questions = [
+            {
+                question: "Qual é a tensão de operação padrão do Arduino Uno?",
+                answers: ["3.3V", "5V", "9V", "12V"],
+                correct: 1
+            },
+            {
+                question: "O que significa IoT?",
+                answers: ["Internet of Things", "Integrated Online Technology", "Internal Operating Tools", "Interactive Object Transmission"],
+                correct: 0
+            },
+            {
+                question: "Qual protocolo é mais usado para comunicação IoT?",
+                answers: ["HTTP", "MQTT", "FTP", "SMTP"],
+                correct: 1
+            },
+            {
+                question: "Quantos pinos digitais o Arduino Uno possui?",
+                answers: ["10", "12", "14", "16"],
+                correct: 2
+            },
+            {
+                question: "Qual componente é usado para conectar Arduino à internet?",
+                answers: ["LED", "Motor", "Módulo WiFi", "Buzzer"],
+                correct: 2
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let answered = false;
+
+        function startQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            answered = false;
+            document.getElementById('loadStatus').textContent = '';
+            showQuestion();
+        }
+
+        function showQuestion() {
+            if (currentQuestion >= questions.length) {
+                showResults();
+                return;
+            }
+
+            answered = false;
+            const q = questions[currentQuestion];
+            document.getElementById('progress').textContent = `${currentQuestion + 1} de ${questions.length}`;
+            document.getElementById('questionText').textContent = q.question;
+
+            const colors = ['red', 'blue', 'orange', 'green'];
+            const answersGrid = document.getElementById('answersGrid');
+            answersGrid.innerHTML = '';
+
+            q.answers.forEach((answer, index) => {
+                const btn = document.createElement('button');
+                btn.className = `answer-btn ${colors[index]}`;
+                btn.textContent = answer;
+                btn.onclick = () => checkAnswer(index);
+                answersGrid.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(selected) {
+            if (answered) return;
+            answered = true;
+
+            const q = questions[currentQuestion];
+            const buttons = document.querySelectorAll('.answer-btn');
+
+            buttons.forEach((btn, index) => {
+                if (index === q.correct) {
+                    btn.classList.add('correct');
+                } else if (index === selected) {
+                    btn.classList.add('incorrect');
+                }
+            });
+
+            if (selected === q.correct) {
+                score++;
+                // Mostra overlay de sucesso
+                const overlay = document.getElementById('successOverlay');
+                overlay.classList.add('show');
+                
+                setTimeout(() => {
+                    overlay.classList.remove('show');
+                }, 1200);
+                
+                setTimeout(() => {
+                    currentQuestion++;
+                    showQuestion();
+                }, 1500);
+            } else {
+                setTimeout(() => {
+                    currentQuestion++;
+                    showQuestion();
+                }, 1500);
+            }
+        }
+
+        function showResults() {
+            const percentage = Math.round((score / questions.length) * 100);
+            const answersGrid = document.getElementById('answersGrid');
+            answersGrid.innerHTML = `
+                <div class="results" style="grid-column: 1 / -1;">
+                    <h2>🎉 Quiz Finalizado!</h2>
+                    <div class="score">${score}/${questions.length}</div>
+                    <p>Você acertou ${percentage}% das questões!</p>
+                    <button class="restart-btn" onclick="startQuiz()">🔄 Jogar Novamente</button>
+                </div>
+            `;
+            document.getElementById('questionText').textContent = 'Parabéns!';
+        }
+
+        function loadJSON(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const data = JSON.parse(e.target.result);
+                    if (Array.isArray(data) && data.length > 0) {
+                        questions = data;
+                        document.getElementById('loadStatus').textContent = `✅ ${questions.length} questões carregadas com sucesso!`;
+                        document.getElementById('loadStatus').style.color = '#22c55e';
+                    } else {
+                        throw new Error('Formato inválido');
+                    }
+                } catch (error) {
+                    document.getElementById('loadStatus').textContent = '❌ Erro ao carregar JSON. Verifique o formato.';
+                    document.getElementById('loadStatus').style.color = '#ef4444';
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function manageQuestions() {
+            alert('Funcionalidade de gerenciamento em desenvolvimento!\n\nPor enquanto, você pode:\n- Importar questões via JSON\n- Exportar questões atuais');
+        }
+
+        function exportQuestions() {
+            const dataStr = JSON.stringify(questions, null, 2);
+            const dataBlob = new Blob([dataStr], {type: 'application/json'});
+            const url = URL.createObjectURL(dataBlob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'questoes-arduino-iot.json';
+            link.click();
+            URL.revokeObjectURL(url);
+            document.getElementById('loadStatus').textContent = '✅ Questões exportadas com sucesso!';
+            document.getElementById('loadStatus').style.color = '#22c55e';
+        }
+    </script>
+</body>
+</html>

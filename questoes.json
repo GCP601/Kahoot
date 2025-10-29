@@ -1,0 +1,747 @@
+[
+  {
+    "question": "Qual método identifica causa raiz de falhas?",
+    "answers": ["5 Porquês", "5S", "Kanban", "FIFO"],
+    "correct": 0
+  },
+  {
+    "question": "Como declarar uma variável inteira em C++?",
+    "answers": ["integer x;", "int x;", "var x;", "number x;"],
+    "correct": 1
+  },
+  {
+    "question": "O que é manutenção preventiva?",
+    "answers": ["Reparo após falha", "Manutenção programada", "Manutenção emergencial", "Troca de equipamento"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a tensão de operação padrão do Arduino Uno?",
+    "answers": ["3.3V", "5V", "9V", "12V"],
+    "correct": 1
+  },
+  {
+    "question": "Como converter String para int?",
+    "answers": ["toInt()", "parseInt()", "String.toInt()", "str.toInt()"],
+    "correct": 0
+  },
+  {
+    "question": "O que é TPM?",
+    "answers": ["Total Productive Maintenance", "Technical Process Management", "Total Plant Monitoring", "Technical Preventive Method"],
+    "correct": 0
+  },
+  {
+    "question": "Qual componente é usado para conectar Arduino à internet?",
+    "answers": ["LED", "Motor", "Módulo WiFi", "Buzzer"],
+    "correct": 2
+  },
+  {
+    "question": "Qual ferramenta é usada para aperto controlado?",
+    "answers": ["Alicate", "Torquímetro", "Chave inglesa", "Martelo"],
+    "correct": 1
+  },
+  {
+    "question": "Como criar uma função sem retorno?",
+    "answers": ["function nome()", "void nome()", "def nome()", "sub nome()"],
+    "correct": 1
+  },
+  {
+    "question": "O que significa IoT?",
+    "answers": ["Internet of Things", "Integrated Online Technology", "Internal Operating Tools", "Interactive Object Transmission"],
+    "correct": 0
+  },
+  {
+    "question": "Qual equipamento mede pressão?",
+    "answers": ["Voltímetro", "Manômetro", "Amperímetro", "Termômetro"],
+    "correct": 1
+  },
+  {
+    "question": "Qual função é executada apenas uma vez no Arduino?",
+    "answers": ["loop()", "setup()", "main()", "start()"],
+    "correct": 1
+  },
+  {
+    "question": "O que é balanceamento dinâmico?",
+    "answers": ["Ajuste de velocidade", "Correção de desbalanceamento em rotação", "Nivelamento de máquinas", "Calibração de sensores"],
+    "correct": 1
+  },
+  {
+    "question": "Quantos pinos digitais o Arduino Uno possui?",
+    "answers": ["10", "12", "14", "16"],
+    "correct": 2
+  },
+  {
+    "question": "Qual operador lógico representa E?",
+    "answers": ["&", "&&", "AND", "and"],
+    "correct": 1
+  },
+  {
+    "question": "O que é MTTR?",
+    "answers": ["Mean Time To Repair", "Maximum Time To Replace", "Minimum Time To Reset", "Mean Total Time Running"],
+    "correct": 0
+  },
+  {
+    "question": "Qual protocolo é mais usado para comunicação IoT?",
+    "answers": ["HTTP", "MQTT", "FTP", "SMTP"],
+    "correct": 1
+  },
+  {
+    "question": "Como escrever valor PWM em um pino?",
+    "answers": ["digitalWrite()", "analogWrite()", "pwmWrite()", "writePWM()"],
+    "correct": 1
+  },
+  {
+    "question": "Qual manutenção usa análise de vibrações?",
+    "answers": ["Corretiva", "Preventiva", "Preditiva", "Emergencial"],
+    "correct": 2
+  },
+  {
+    "question": "O que é um sensor DHT11?",
+    "answers": ["Sensor de luz", "Sensor de som", "Sensor de temperatura e umidade", "Sensor de movimento"],
+    "correct": 2
+  },
+  {
+    "question": "Qual símbolo indica comentário de uma linha?",
+    "answers": ["//", "/*", "#", "--"],
+    "correct": 0
+  },
+  {
+    "question": "O que é lubrificação?",
+    "answers": ["Limpeza de peças", "Redução de atrito", "Aquecimento de motores", "Proteção elétrica"],
+    "correct": 1
+  },
+  {
+    "question": "Qual linguagem de programação é usada no Arduino IDE?",
+    "answers": ["Python", "Java", "C/C++", "JavaScript"],
+    "correct": 2
+  },
+  {
+    "question": "Qual função retorna o tempo em milissegundos?",
+    "answers": ["time()", "getTime()", "millis()", "clock()"],
+    "correct": 2
+  },
+  {
+    "question": "Qual equipamento detecta vazamentos por ultrassom?",
+    "answers": ["Multímetro", "Megôhmetro", "Detector ultrassônico", "Termômetro"],
+    "correct": 2
+  },
+  {
+    "question": "Qual é a função do pino GND no Arduino?",
+    "answers": ["Alimentação positiva", "Terra (ground)", "Sinal PWM", "Comunicação serial"],
+    "correct": 1
+  },
+  {
+    "question": "Como fazer um loop for de 0 a 9?",
+    "answers": ["for(i=0; i<10; i++)", "for(int i=0; i<10; i++)", "for(i<10; i++)", "for(int i=0; i<=9)"],
+    "correct": 1
+  },
+  {
+    "question": "O que é alinhamento de eixos?",
+    "answers": ["Calibração de sensores", "Ajuste de temperatura", "Centralização de eixos acoplados", "Balanceamento de rotores"],
+    "correct": 2
+  },
+  {
+    "question": "O que significa PWM?",
+    "answers": ["Power Wave Modulation", "Pulse Width Modulation", "Program Write Memory", "Positive Wire Management"],
+    "correct": 1
+  },
+  {
+    "question": "Qual estrutura repete código enquanto condição for verdadeira?",
+    "answers": ["for", "if", "while", "switch"],
+    "correct": 2
+  },
+  {
+    "question": "Qual método identifica falhas por temperatura?",
+    "answers": ["Ultrassom", "Termografia", "Análise de óleo", "Medição elétrica"],
+    "correct": 1
+  },
+  {
+    "question": "Qual módulo permite comunicação Bluetooth no Arduino?",
+    "answers": ["HC-05", "DHT22", "LM35", "PIR"],
+    "correct": 0
+  },
+  {
+    "question": "Como declarar uma constante no Arduino?",
+    "answers": ["var PI = 3.14;", "let PI = 3.14;", "const int PI = 3.14;", "final PI = 3.14;"],
+    "correct": 2
+  },
+  {
+    "question": "Qual equipamento mede isolamento elétrico?",
+    "answers": ["Multímetro", "Megôhmetro", "Amperímetro", "Osciloscópio"],
+    "correct": 1
+  },
+  {
+    "question": "Quantos pinos analógicos o Arduino Uno possui?",
+    "answers": ["4", "6", "8", "10"],
+    "correct": 1
+  },
+  {
+    "question": "Qual operador incrementa uma variável em 1?",
+    "answers": ["+=", "++", "+1", "inc"],
+    "correct": 1
+  },
+  {
+    "question": "O que é manutenção preditiva?",
+    "answers": ["Reparo após quebra", "Manutenção por calendário", "Monitoramento de condições", "Troca programada"],
+    "correct": 2
+  },
+  {
+    "question": "O que é o ESP8266?",
+    "answers": ["Um tipo de Arduino", "Módulo WiFi", "Sensor de temperatura", "Display LCD"],
+    "correct": 1
+  },
+  {
+    "question": "Como ler dados disponíveis na serial?",
+    "answers": ["Serial.read()", "Serial.get()", "Serial.available()", "Serial.receive()"],
+    "correct": 0
+  },
+  {
+    "question": "Qual é o objetivo do 5S?",
+    "answers": ["Aumentar vendas", "Organização e limpeza", "Reduzir pessoal", "Aumentar produção"],
+    "correct": 1
+  },
+  {
+    "question": "Qual função inicia a comunicação serial no Arduino?",
+    "answers": ["Serial.start()", "Serial.begin()", "Serial.init()", "Serial.open()"],
+    "correct": 1
+  },
+  {
+    "question": "Qual função mapeia valores de uma faixa para outra?",
+    "answers": ["convert()", "map()", "scale()", "transform()"],
+    "correct": 1
+  },
+  {
+    "question": "O que significa OEE?",
+    "answers": ["Overall Equipment Effectiveness", "Operational Efficiency Evaluation", "Optimized Energy Efficiency", "Overall Electric Equipment"],
+    "correct": 0
+  },
+  {
+    "question": "O que é um LED RGB?",
+    "answers": ["LED de alta potência", "LED com três cores", "LED infravermelho", "LED ultravioleta"],
+    "correct": 1
+  },
+  {
+    "question": "Como limitar um valor entre min e max?",
+    "answers": ["limit()", "constrain()", "clamp()", "bound()"],
+    "correct": 1
+  },
+  {
+    "question": "Qual rolamento suporta cargas axiais?",
+    "answers": ["Rolamento de esferas", "Rolamento de rolos", "Rolamento axial", "Rolamento cônico"],
+    "correct": 2
+  },
+  {
+    "question": "Qual sensor detecta movimento?",
+    "answers": ["LDR", "DHT11", "PIR", "LM35"],
+    "correct": 2
+  },
+  {
+    "question": "Qual tipo de dado usa 1 byte?",
+    "answers": ["int", "byte", "short", "char"],
+    "correct": 1
+  },
+  {
+    "question": "O que é cavitação em bombas?",
+    "answers": ["Vazamento", "Formação de bolhas de vapor", "Superaquecimento", "Corrosão"],
+    "correct": 1
+  },
+  {
+    "question": "O que é o protocolo I2C?",
+    "answers": ["Protocolo de internet", "Protocolo de comunicação serial", "Protocolo wireless", "Protocolo de vídeo"],
+    "correct": 1
+  },
+  {
+    "question": "Como declarar variável de ponto flutuante?",
+    "answers": ["float x;", "decimal x;", "double x;", "real x;"],
+    "correct": 0
+  },
+  {
+    "question": "Qual instrumento mede vibração?",
+    "answers": ["Termômetro", "Acelerômetro", "Manômetro", "Voltímetro"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a velocidade padrão de comunicação serial?",
+    "answers": ["2400 bps", "9600 bps", "19200 bps", "115200 bps"],
+    "correct": 1
+  },
+  {
+    "question": "Qual operador calcula o resto da divisão?",
+    "answers": ["/", "%", "mod", "remainder"],
+    "correct": 1
+  },
+  {
+    "question": "O que é manutenção autônoma?",
+    "answers": ["Manutenção automática", "Operador realiza inspeções básicas", "Manutenção robotizada", "Manutenção terceirizada"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um resistor pull-up?",
+    "answers": ["Resistor de alta potência", "Resistor que conecta pino ao VCC", "Resistor que protege LED", "Resistor variável"],
+    "correct": 1
+  },
+  {
+    "question": "Como pausar em microssegundos?",
+    "answers": ["delay()", "delayMicroseconds()", "pause()", "waitMicros()"],
+    "correct": 1
+  },
+  {
+    "question": "Qual tipo de correia transmite mais potência?",
+    "answers": ["Correia plana", "Correia em V", "Correia dentada", "Correia redonda"],
+    "correct": 2
+  },
+  {
+    "question": "Qual plataforma cloud é popular para projetos IoT?",
+    "answers": ["Photoshop", "ThingSpeak", "AutoCAD", "Premiere"],
+    "correct": 1
+  },
+  {
+    "question": "Como verificar se há dados na serial?",
+    "answers": ["Serial.check()", "Serial.available()", "Serial.hasData()", "Serial.ready()"],
+    "correct": 1
+  },
+  {
+    "question": "O que é ordem de serviço (OS)?",
+    "answers": ["Documento de compra", "Solicitação de manutenção", "Relatório financeiro", "Manual técnico"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um servo motor?",
+    "answers": ["Motor que gira continuamente", "Motor com controle de posição", "Motor de corrente alternada", "Motor industrial"],
+    "correct": 1
+  },
+  {
+    "question": "Qual biblioteca é necessária para usar String?",
+    "answers": ["Nenhuma, é nativa", "String.h", "Arduino.h", "Text.h"],
+    "correct": 0
+  },
+  {
+    "question": "Qual método analisa falhas de equipamentos?",
+    "answers": ["5S", "FMEA", "Kanban", "JIT"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a memória Flash do Arduino Uno?",
+    "answers": ["16 KB", "32 KB", "64 KB", "128 KB"],
+    "correct": 1
+  },
+  {
+    "question": "Como obter o tamanho de um array?",
+    "answers": ["sizeof(array)", "array.length", "length(array)", "size(array)"],
+    "correct": 0
+  },
+  {
+    "question": "O que é análise de óleo lubrificante?",
+    "answers": ["Troca de óleo", "Verificação de contaminação e desgaste", "Medição de temperatura", "Limpeza de filtros"],
+    "correct": 1
+  },
+  {
+    "question": "O que é o Node-RED?",
+    "answers": ["Tipo de Arduino", "Ferramenta de programação visual para IoT", "Sensor de temperatura", "Protocolo de rede"],
+    "correct": 1
+  },
+  {
+    "question": "Qual palavra-chave sai de um loop?",
+    "answers": ["exit", "break", "stop", "end"],
+    "correct": 1
+  },
+  {
+    "question": "Qual ferramenta remove rolamentos?",
+    "answers": ["Martelo", "Saca-polia", "Alicate", "Chave de fenda"],
+    "correct": 1
+  },
+  {
+    "question": "Qual componente armazena energia temporariamente?",
+    "answers": ["Resistor", "Capacitor", "Diodo", "Transistor"],
+    "correct": 1
+  },
+  {
+    "question": "Qual palavra-chave pula para próxima iteração?",
+    "answers": ["skip", "next", "continue", "pass"],
+    "correct": 2
+  },
+  {
+    "question": "O que é folga em mancais?",
+    "answers": ["Espaço entre eixo e mancal", "Temperatura máxima", "Velocidade limite", "Pressão de óleo"],
+    "correct": 0
+  },
+  {
+    "question": "O que é um sensor ultrassônico?",
+    "answers": ["Sensor de luz", "Sensor de distância", "Sensor de temperatura", "Sensor de pressão"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é o range do analogWrite()?",
+    "answers": ["0-255", "0-1023", "0-100", "0-5"],
+    "correct": 0
+  },
+  {
+    "question": "O que é backlog de manutenção?",
+    "answers": ["Estoque de peças", "Acúmulo de serviços pendentes", "Histórico de falhas", "Lista de ferramentas"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é o microcontrolador do Arduino Uno?",
+    "answers": ["ATmega168", "ATmega328P", "ATtiny85", "ATmega2560"],
+    "correct": 1
+  },
+  {
+    "question": "Qual operador acessa membro de estrutura?",
+    "answers": ["->", ".", "::", "=>"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a função de um redutor?",
+    "answers": ["Aumentar velocidade", "Reduzir velocidade e aumentar torque", "Filtrar óleo", "Resfriar motor"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um relé?",
+    "answers": ["Sensor digital", "Chave eletromecânica", "Display LCD", "Módulo WiFi"],
+    "correct": 1
+  },
+  {
+    "question": "Como definir uma macro?",
+    "answers": ["#define", "const", "macro", "var"],
+    "correct": 0
+  },
+  {
+    "question": "O que é manutenção centrada em confiabilidade (RCM)?",
+    "answers": ["Manutenção barata", "Estratégia baseada em criticidade", "Manutenção rápida", "Manutenção automática"],
+    "correct": 1
+  },
+  {
+    "question": "Qual função lê um pino digital no Arduino?",
+    "answers": ["digitalRead()", "pinMode()", "analogRead()", "digitalWrite()"],
+    "correct": 0
+  },
+  {
+    "question": "Qual função calcula valor absoluto?",
+    "answers": ["abs()", "absolute()", "fabs()", "mod()"],
+    "correct": 0
+  },
+  {
+    "question": "Qual acoplamento permite desalinhamento angular?",
+    "answers": ["Acoplamento rígido", "Acoplamento flexível", "Acoplamento de engrenagens", "Acoplamento de discos"],
+    "correct": 1
+  },
+  {
+    "question": "O que é MQTT?",
+    "answers": ["Tipo de Arduino", "Protocolo de mensagens leve para IoT", "Sensor de movimento", "Linguagem de programação"],
+    "correct": 1
+  },
+  {
+    "question": "Como converter char para maiúscula?",
+    "answers": ["toUpper()", "toUpperCase()", "upper()", "uppercase()"],
+    "correct": 1
+  },
+  {
+    "question": "O que é PCM (Planejamento e Controle de Manutenção)?",
+    "answers": ["Software CAD", "Gestão de atividades de manutenção", "Controle de qualidade", "Sistema de produção"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a resolução do conversor ADC do Arduino Uno?",
+    "answers": ["8 bits", "10 bits", "12 bits", "16 bits"],
+    "correct": 1
+  },
+  {
+    "question": "Qual função retorna o menor de dois valores?",
+    "answers": ["min()", "minimum()", "lower()", "least()"],
+    "correct": 0
+  },
+  {
+    "question": "Qual é a função de um inversor de frequência?",
+    "answers": ["Proteger motores", "Controlar velocidade de motores", "Medir corrente", "Transformar tensão"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um fotoresistor (LDR)?",
+    "answers": ["Sensor de temperatura", "Sensor de luz", "Sensor de som", "Sensor de pressão"],
+    "correct": 1
+  },
+  {
+    "question": "Como criar estrutura de dados personalizada?",
+    "answers": ["class", "struct", "type", "object"],
+    "correct": 1
+  },
+  {
+    "question": "O que é fadiga de material?",
+    "answers": ["Desgaste por temperatura", "Falha por cargas cíclicas", "Corrosão química", "Oxidação"],
+    "correct": 1
+  },
+  {
+    "question": "Qual shield é usado para ethernet no Arduino?",
+    "answers": ["WiFi Shield", "Ethernet Shield", "Motor Shield", "Proto Shield"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a diferença entre = e ==?",
+    "answers": ["Nenhuma", "= atribui, == compara", "= compara, == atribui", "São iguais"],
+    "correct": 1
+  },
+  {
+    "question": "O que é shutdown de manutenção?",
+    "answers": ["Parada emergencial", "Parada programada para manutenção", "Desligamento por falta de energia", "Falha de equipamento"],
+    "correct": 1
+  },
+  {
+    "question": "O que é o protocolo SPI?",
+    "answers": ["Protocolo de internet", "Protocolo de comunicação serial síncrona", "Protocolo wireless", "Protocolo USB"],
+    "correct": 1
+  },
+  {
+    "question": "O que significa MTBF?",
+    "answers": ["Mean Time Before Failure", "Mean Time Between Failures", "Maximum Time Before Fix", "Maintenance Time Base Factor"],
+    "correct": 1
+  },
+  {
+    "question": "Qual norma trata de segurança em máquinas?",
+    "answers": ["ISO 9001", "NR-12", "ISO 14001", "NR-6"],
+    "correct": 1
+  },
+  {
+    "question": "Qual função configura um pino como entrada ou saída?",
+    "answers": ["pinMode()", "digitalRead()", "digitalWrite()", "analogWrite()"],
+    "correct": 0
+  },
+  {
+    "question": "Qual tipo de manutenção ocorre após a falha?",
+    "answers": ["Preventiva", "Preditiva", "Corretiva", "Autônoma"],
+    "correct": 2
+  },
+  {
+    "question": "O que é selo mecânico?",
+    "answers": ["Lacre de segurança", "Dispositivo de vedação dinâmica", "Proteção elétrica", "Sistema de alarme"],
+    "correct": 1
+  },
+  {
+    "question": "O que é o ESP32?",
+    "answers": ["Tipo de sensor", "Microcontrolador com WiFi e Bluetooth", "Display OLED", "Motor DC"],
+    "correct": 1
+  },
+  {
+    "question": "Qual função é executada continuamente no Arduino?",
+    "answers": ["setup()", "loop()", "repeat()", "run()"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a vida útil típica de um rolamento?",
+    "answers": ["Até a primeira falha", "10.000 horas", "Baseada em L10", "Infinita"],
+    "correct": 2
+  },
+  {
+    "question": "Qual componente limita a corrente em um circuito?",
+    "answers": ["Capacitor", "Diodo", "Resistor", "Indutor"],
+    "correct": 2
+  },
+  {
+    "question": "Qual função aguarda um tempo em milissegundos?",
+    "answers": ["wait()", "sleep()", "delay()", "pause()"],
+    "correct": 2
+  },
+  {
+    "question": "O que é manutenção baseada em condição?",
+    "answers": ["Manutenção por tempo", "Manutenção após monitoramento", "Manutenção emergencial", "Manutenção automática"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um buzzer?",
+    "answers": ["Sensor de som", "Emissor de som", "Display", "Motor"],
+    "correct": 1
+  },
+  {
+    "question": "Como escrever em um pino digital no Arduino?",
+    "answers": ["digitalWrite(pin, value)", "pinWrite(pin, value)", "setPin(pin, value)", "writeDigital(pin, value)"],
+    "correct": 0
+  },
+  {
+    "question": "Qual sistema gerencia manutenção?",
+    "answers": ["ERP", "CMMS", "CRM", "SCM"],
+    "correct": 1
+  },
+  {
+    "question": "Qual biblioteca é usada para servo motores?",
+    "answers": ["Servo.h", "Motor.h", "Stepper.h", "PWM.h"],
+    "correct": 0
+  },
+  {
+    "question": "Qual valor representa HIGH no Arduino?",
+    "answers": ["0", "1", "5V", "true"],
+    "correct": 1
+  },
+  {
+    "question": "O que é corrosão galvânica?",
+    "answers": ["Oxidação por água", "Corrosão entre metais diferentes", "Corrosão por temperatura", "Desgaste mecânico"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um sensor de temperatura LM35?",
+    "answers": ["Sensor digital", "Sensor analógico de temperatura", "Sensor de umidade", "Sensor de pressão"],
+    "correct": 1
+  },
+  {
+    "question": "Como ler um pino analógico?",
+    "answers": ["digitalRead()", "analogRead()", "readAnalog()", "getAnalog()"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a função de um soft starter?",
+    "answers": ["Proteger fiação", "Partida suave de motores", "Medir potência", "Inverter fase"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a corrente máxima por pino do Arduino Uno?",
+    "answers": ["10 mA", "20 mA", "40 mA", "100 mA"],
+    "correct": 2
+  },
+  {
+    "question": "Qual operador é usado para comparação de igualdade?",
+    "answers": ["=", "==", "===", "!="],
+    "correct": 1
+  },
+  {
+    "question": "O que é manutenção de classe mundial?",
+    "answers": ["Manutenção cara", "Padrão de excelência internacional", "Manutenção básica", "Manutenção terceirizada"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um display LCD 16x2?",
+    "answers": ["Display de 16 cores", "Display de 16 colunas e 2 linhas", "Display de 16 bits", "Display touchscreen"],
+    "correct": 1
+  },
+  {
+    "question": "Como iniciar a comunicação serial a 9600 bps?",
+    "answers": ["Serial.start(9600)", "Serial.begin(9600)", "Serial.init(9600)", "Serial.open(9600)"],
+    "correct": 1
+  },
+  {
+    "question": "Qual ferramenta identifica gargalos?",
+    "answers": ["Diagrama de Pareto", "Fluxograma", "Histograma", "5S"],
+    "correct": 0
+  },
+  {
+    "question": "Qual protocolo usa o módulo NRF24L01?",
+    "answers": ["WiFi", "Bluetooth", "Comunicação RF 2.4GHz", "Zigbee"],
+    "correct": 2
+  },
+  {
+    "question": "Qual função imprime texto no Monitor Serial?",
+    "answers": ["Serial.write()", "Serial.print()", "Serial.send()", "Serial.display()"],
+    "correct": 1
+  },
+  {
+    "question": "O que é disponibilidade de equipamento?",
+    "answers": ["Quantidade no estoque", "Tempo disponível para produção", "Número de operadores", "Velocidade de operação"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um potenciômetro?",
+    "answers": ["Resistor fixo", "Resistor variável", "Capacitor", "Diodo"],
+    "correct": 1
+  },
+  {
+    "question": "Como declarar um array de 5 inteiros?",
+    "answers": ["int array[5];", "array int[5];", "int[5] array;", "array[5] int;"],
+    "correct": 0
+  },
+  {
+    "question": "Qual proteção evita sobrecarga em motores?",
+    "answers": ["Fusível", "Relé térmico", "Disjuntor", "Todas as anteriores"],
+    "correct": 3
+  },
+  {
+    "question": "Qual função escreve valor em pino digital?",
+    "answers": ["digitalRead()", "digitalWrite()", "analogWrite()", "pinMode()"],
+    "correct": 1
+  },
+  {
+    "question": "Qual estrutura testa múltiplas condições?",
+    "answers": ["if-else", "switch-case", "for", "while"],
+    "correct": 1
+  },
+  {
+    "question": "O que é plano de manutenção?",
+    "answers": ["Lista de peças", "Programação de atividades preventivas", "Manual do equipamento", "Orçamento anual"],
+    "correct": 1
+  },
+  {
+    "question": "O que é o Arduino Mega?",
+    "answers": ["Arduino menor", "Arduino com mais pinos", "Arduino sem USB", "Arduino wireless"],
+    "correct": 1
+  },
+  {
+    "question": "Qual operador lógico representa OU?",
+    "answers": ["|", "||", "OR", "or"],
+    "correct": 1
+  },
+  {
+    "question": "Qual indicador mede eficiência de manutenção?",
+    "answers": ["ROI", "KPI", "OEE", "Todos os anteriores"],
+    "correct": 3
+  },
+  {
+    "question": "Qual sensor mede aceleração?",
+    "answers": ["DHT11", "PIR", "MPU6050", "LDR"],
+    "correct": 2
+  },
+  {
+    "question": "Como negar uma condição booleana?",
+    "answers": ["NOT", "~", "!", "-"],
+    "correct": 2
+  },
+  {
+    "question": "O que é manutenção de emergência?",
+    "answers": ["Manutenção programada", "Manutenção não planejada urgente", "Manutenção preventiva", "Manutenção autônoma"],
+    "correct": 1
+  },
+  {
+    "question": "O que é um transistor?",
+    "answers": ["Sensor", "Semicondutor para amplificar/comutar", "Display", "Conector"],
+    "correct": 1
+  },
+  {
+    "question": "Qual tipo de dado armazena texto?",
+    "answers": ["char", "String", "text", "varchar"],
+    "correct": 1
+  },
+  {
+    "question": "Qual é a função do cristal oscilador?",
+    "answers": ["Amplificar sinal", "Gerar clock do sistema", "Armazenar dados", "Converter tensão"],
+    "correct": 1
+  },
+  {
+    "question": "Como definir um pino como saída?",
+    "answers": ["pinMode(pin, OUTPUT)", "setMode(pin, OUTPUT)", "pinOutput(pin)", "configPin(pin, OUTPUT)"],
+    "correct": 0
+  },
+  {
+    "question": "O que é CoAP?",
+    "answers": ["Tipo de Arduino", "Protocolo IoT para dispositivos restritos", "Sensor wireless", "Display touchscreen"],
+    "correct": 1
+  },
+  {
+    "question": "Qual símbolo termina uma instrução em C++?",
+    "answers": [".", ",", ";", ":"],
+    "correct": 2
+  },
+  {
+    "question": "Qual biblioteca é usada para display LCD?",
+    "answers": ["LCD.h", "LiquidCrystal.h", "Display.h", "Screen.h"],
+    "correct": 1
+  },
+  {
+    "question": "Como retornar um valor inteiro de uma função?",
+    "answers": ["void", "int", "return", "output"],
+    "correct": 1
+  },
+  {
+    "question": "O que é edge computing em IoT?",
+    "answers": ["Processamento na nuvem", "Processamento local nos dispositivos", "Tipo de sensor", "Protocolo de rede"],
+    "correct": 1
+  },
+  {
+    "question": "Como gerar número aleatório de 0 a 99?",
+    "answers": ["random(100)", "rand(100)", "random(0,99)", "getRandom(100)"],
+    "correct": 0
+  }
+]
